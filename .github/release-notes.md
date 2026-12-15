@@ -13,4 +13,6 @@
 
 The `.xpi` and `-firefox.zip` files are the Firefox build, not signed by Mozilla. The `.crx` file is a signed package for Chromium browsers.
 
+Chrome Web Store: https://chromewebstore.google.com/detail/cjbjoomhgdnahndnnnaehimbefkollef
+
 Support: https://buymeacoffee.com/ksa402
