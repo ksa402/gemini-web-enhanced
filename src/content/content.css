@@ -1,0 +1,39 @@
+/*
+ * Gemini Clean View: what is hidden on the page.
+ * Everything is hidden from the first moment, so nothing flashes while Gemini loads;
+ * content.js marks <html> with data-gcv-…="show" for a part the user switched back on.
+ * The names are Gemini's own element names, so this works in every language.
+ */
+
+/*
+ * "Gemini is AI and can make mistakes" under the message box.
+ * Its text goes, a small gap stays, so the box does not touch the bottom of the window.
+ */
+html:not([data-gcv-note='show']) hallucination-disclaimer {
+  display: block !important;
+  box-sizing: border-box !important;
+  height: 14px !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+html:not([data-gcv-note='show']) hallucination-disclaimer > * {
+  display: none !important;
+}
+
+/* good response / bad response */
+html:not([data-gcv-rating='show']) :is(thumb-up-button, thumb-down-button) {
+  display: none !important;
+}
+
+/* the file or picture name after a paragraph; hidden text is not copied with a selection */
+html:not([data-gcv-sources='show'])
+  :is(sources-carousel-inline, source-inline-chip, .source-inline-chip-container, source-footnote) {
+  display: none !important;
+}
+
+/* the label beside the scrollbar that names the part of the chat you are in; the scrollbar stays */
+html:not([data-gcv-position='show']) chat-turn-navigation-widget .turn-navigation-pill {
+  display: none !important;
+}

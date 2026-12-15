@@ -1,0 +1,81 @@
+<div align="center">
+
+<img src="src/icons/icon128.png" width="96" alt="">
+
+# Gemini Clean View
+
+Hides the extras around Gemini's answers, so you can read them and copy them without the clutter.
+
+**Completely free and open source** (MIT): no ads, no accounts, no paid version.
+
+[![Download](https://img.shields.io/badge/Download-Latest%20release-3260ba?logo=github)](https://github.com/ksa402/gemini-clean-view/releases/latest)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ksa402)
+
+</div>
+
+![Screenshot](store/screenshot1_1280x800.png)
+
+## What it hides
+
+- **The mistakes notice** under the message box. A small gap stays, so the box does not touch the bottom of the window.
+- **Like and dislike** under every answer. The copy button and the rest stay.
+- **Source names** after paragraphs (a file, a picture or a site). They are also left out when you select text and copy it.
+- **The label beside the scrollbar** that names the part of the chat you are in. The scrollbar itself stays.
+
+Each one has its own switch, all are on to begin with, and an open Gemini page follows a switch at once.
+
+The popup comes in 18 languages (Arabic, English, Spanish, Portuguese, French, German, Italian, Turkish, Indonesian,
+Filipino, Russian, Chinese, Japanese, Korean, Hindi, Bengali, Urdu and Persian), light or dark with your system. The
+hiding does not depend on the language Gemini is in.
+
+![Screenshot](store/screenshot2_1280x800.png)
+
+## Install
+
+Chrome, Edge, Brave and other Chromium browsers:
+
+1. Download the zip from the [latest release](https://github.com/ksa402/gemini-clean-view/releases/latest) and extract it to a folder you will keep.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Press **Load unpacked** and choose that folder (`src` if you cloned the repository).
+4. Refresh any Gemini page that was already open.
+
+## Permissions and privacy
+
+| Access | Why |
+| --- | --- |
+| `storage` | Saves your four switches and the popup language |
+| `gemini.google.com` | Runs only on Gemini |
+
+The extension makes no network requests, collects nothing and does not read your chats. It only hides parts of the page
+with a style sheet. Gemini can still make mistakes, so check important answers.
+
+## Project structure
+
+```text
+src/                 # the extension
+├── manifest.json
+├── _locales/        # store name and description translations
+├── content/         # content.css hides the parts; content.js follows the switches
+├── icons/           # extension icons
+├── popup/           # toolbar popup
+└── shared/          # the design and code every popup shares
+tools/package.py     # builds the release zip (and the Firefox copy)
+```
+
+If a Gemini update brings a hidden part back, its element name has probably changed: the names are all in
+`src/content/content.css`.
+
+## Development
+
+```sh
+npm install
+npm run lint
+npm run format
+npm run package
+```
+
+## Support
+
+If this saves you time, you can [buy me a coffee](https://buymeacoffee.com/ksa402).
+
+This is an independent project, not affiliated with or endorsed by Google.

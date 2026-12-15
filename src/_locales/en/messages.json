@@ -1,0 +1,8 @@
+{
+  "appName": {
+    "message": "Gemini Clean View"
+  },
+  "appDesc": {
+    "message": "Hides the mistakes notice, like and dislike, source names and the scrollbar label in Gemini. Each one has its own switch."
+  }
+}
