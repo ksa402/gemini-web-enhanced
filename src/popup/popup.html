@@ -4,6 +4,18 @@
     <meta charset="utf-8" />
     <title>Gemini Web Enhanced</title>
     <link rel="stylesheet" href="../shared/ui.css" />
+    <style>
+      /* eight rows have to fit the 600px a popup may be tall */
+      main {
+        padding-block: 0 4px;
+      }
+      section {
+        padding-block: 8px;
+      }
+      .row + .row {
+        margin-top: 8px;
+      }
+    </style>
   </head>
   <body>
     <header class="head">
@@ -49,6 +61,10 @@
         <label class="row">
           <span><strong data-t="sidebar"></strong><small data-t="sidebarHint"></small></span>
           <input class="switch" type="checkbox" id="sidebar" checked />
+        </label>
+        <label class="row">
+          <span><strong data-t="badge"></strong><small data-t="badgeHint"></small></span>
+          <input class="switch" type="checkbox" id="badge" />
         </label>
       </section>
 

@@ -1,6 +1,6 @@
 ## What's new
 
-- The sidebar also opens under the mouse in a narrow or half-screen window: rest the mouse at the edge it slides in from.
+- New switch, off to begin with: a clear label stays at the top of temporary chats.
 
 ## Install
 

@@ -1,31 +1,69 @@
 /**
  * Gemini Web Enhanced: marks the page with the parts the user wants to see again.
  * The hiding itself is in content.css. It also opens the sidebar when the mouse
- * moves over it and closes it on a click outside it.
+ * moves over it and closes it on a click outside it, and
+ * labels temporary chats.
  */
 (() => {
   'use strict';
 
-  const DEFAULTS = { note: true, rating: true, sources: true, position: true, glow: true };
+  const PARTS = { note: true, rating: true, sources: true, position: true, glow: true };
+  const DEFAULTS = { ...PARTS, hover: true, sidebar: true, badge: false };
+
+  // the label on a temporary chat, in the language of the page
+  const TEMPORARY = {
+    ar: 'محادثة مؤقتة',
+    en: 'Temporary chat',
+    es: 'Chat temporal',
+    pt: 'Chat temporário',
+    fr: 'Discussion éphémère',
+    de: 'Temporärer Chat',
+    it: 'Chat temporanea',
+    tr: 'Geçici sohbet',
+    id: 'Chat sementara',
+    fil: 'Pansamantalang chat',
+    ru: 'Временный чат',
+    zh: '临时对话',
+    ja: '一時チャット',
+    ko: '임시 채팅',
+    fa: 'گپ موقت',
+    hi: 'अस्थायी चैट',
+    bn: 'অস্থায়ী চ্যাট',
+    ur: 'عارضی چیٹ',
+  };
 
   let closeSidebar = true;
   let openSidebar = true;
 
+  /** content.css writes this text above a temporary chat; without it there is no label. */
+  function setBadge(on) {
+    const root = document.documentElement;
+    const label = TEMPORARY[root.lang.split('-')[0].toLowerCase()] ?? TEMPORARY.en;
+    root.toggleAttribute('data-gcv-badge', on);
+    if (on) root.style.setProperty('--gcv-badge', JSON.stringify(label));
+    else root.style.removeProperty('--gcv-badge');
+  }
+
   function apply(hidden) {
+    if ('badge' in hidden) setBadge(hidden.badge);
     if ('sidebar' in hidden) closeSidebar = hidden.sidebar;
     if ('hover' in hidden) openSidebar = hidden.hover;
-    for (const part of Object.keys(DEFAULTS)) {
+    for (const part of Object.keys(PARTS)) {
       if (!(part in hidden)) continue;
       if (hidden[part]) document.documentElement.removeAttribute(`data-gcv-${part}`);
       else document.documentElement.setAttribute(`data-gcv-${part}`, 'show');
     }
   }
 
-  chrome.storage.local.get({ ...DEFAULTS, hover: true, sidebar: true }).then(apply);
+  chrome.storage.local.get(DEFAULTS).then(apply);
 
   chrome.storage.onChanged.addListener((changes, area) => {
     if (area !== 'local') return;
-    apply(Object.fromEntries(Object.entries(changes).map(([key, { newValue }]) => [key, newValue ?? true])));
+    apply(
+      Object.fromEntries(
+        Object.entries(changes).map(([key, { newValue }]) => [key, newValue ?? DEFAULTS[key]]),
+      ),
+    );
   });
 
   // a narrow window has no sidebar until its menu button slides one in over the page (mat-sidenav)

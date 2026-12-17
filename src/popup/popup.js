@@ -19,6 +19,8 @@ const WORDS = {
     hoverHint: 'عند تمرير الماوس عليه وهو مغلق',
     sidebar: 'إغلاق الشريط الجانبي تلقائيًا',
     sidebarHint: 'عند الضغط في أي مكان خارجه',
+    badge: 'تمييز المحادثات المؤقتة',
+    badgeHint: 'علامة واضحة أعلى الصفحة',
     open: 'فتح Gemini',
   },
   en: {
@@ -37,6 +39,8 @@ const WORDS = {
     hoverHint: 'When the mouse moves over it while closed',
     sidebar: 'Close the sidebar by itself',
     sidebarHint: 'When you click anywhere outside it',
+    badge: 'Mark temporary chats',
+    badgeHint: 'A clear label at the top of the page',
     open: 'Open Gemini',
   },
   es: {
@@ -55,6 +59,8 @@ const WORDS = {
     hoverHint: 'Al pasar el ratón por encima',
     sidebar: 'Cerrar la barra lateral sola',
     sidebarHint: 'Al hacer clic fuera de ella',
+    badge: 'Señalar los chats temporales',
+    badgeHint: 'Una etiqueta clara arriba',
     open: 'Abrir Gemini',
   },
   pt: {
@@ -73,6 +79,8 @@ const WORDS = {
     hoverHint: 'Ao passar o mouse sobre ela',
     sidebar: 'Fechar a barra lateral sozinha',
     sidebarHint: 'Ao clicar fora dela',
+    badge: 'Marcar chats temporários',
+    badgeHint: 'Um aviso claro no topo',
     open: 'Abrir o Gemini',
   },
   fr: {
@@ -91,6 +99,8 @@ const WORDS = {
     hoverHint: 'Quand la souris passe dessus',
     sidebar: 'Fermer le panneau latéral tout seul',
     sidebarHint: 'Quand vous cliquez en dehors',
+    badge: 'Signaler les discussions éphémères',
+    badgeHint: 'Une étiquette claire en haut',
     open: 'Ouvrir Gemini',
   },
   de: {
@@ -109,6 +119,8 @@ const WORDS = {
     hoverHint: 'Wenn die Maus darüberfährt',
     sidebar: 'Seitenleiste automatisch schließen',
     sidebarHint: 'Beim Klick außerhalb davon',
+    badge: 'Temporäre Chats markieren',
+    badgeHint: 'Ein deutliches Schild oben',
     open: 'Gemini öffnen',
   },
   it: {
@@ -127,6 +139,8 @@ const WORDS = {
     hoverHint: 'Quando ci passi sopra con il mouse',
     sidebar: 'Chiudi la barra laterale da sola',
     sidebarHint: 'Quando fai clic al di fuori',
+    badge: 'Segnala le chat temporanee',
+    badgeHint: 'Un’etichetta chiara in alto',
     open: 'Apri Gemini',
   },
   tr: {
@@ -145,6 +159,8 @@ const WORDS = {
     hoverHint: 'Fareyi üzerine getirdiğinizde',
     sidebar: 'Kenar çubuğunu kendiliğinden kapat',
     sidebarHint: 'Dışında bir yere tıkladığınızda',
+    badge: 'Geçici sohbetleri işaretle',
+    badgeHint: 'Üstte belirgin bir etiket',
     open: 'Gemini’yi aç',
   },
   id: {
@@ -163,6 +179,8 @@ const WORDS = {
     hoverHint: 'Saat mouse diarahkan ke sana',
     sidebar: 'Tutup bilah samping otomatis',
     sidebarHint: 'Saat Anda mengeklik di luarnya',
+    badge: 'Tandai chat sementara',
+    badgeHint: 'Label jelas di bagian atas',
     open: 'Buka Gemini',
   },
   fil: {
@@ -181,6 +199,8 @@ const WORDS = {
     hoverHint: 'Kapag itinapat dito ang mouse',
     sidebar: 'Kusang isara ang sidebar',
     sidebarHint: 'Kapag nag-click ka sa labas nito',
+    badge: 'Markahan ang pansamantalang chat',
+    badgeHint: 'Malinaw na label sa itaas',
     open: 'Buksan ang Gemini',
   },
   ru: {
@@ -199,6 +219,8 @@ const WORDS = {
     hoverHint: 'При наведении мыши',
     sidebar: 'Закрывать боковую панель автоматически',
     sidebarHint: 'При щелчке вне её',
+    badge: 'Отмечать временные чаты',
+    badgeHint: 'Заметная метка вверху',
     open: 'Открыть Gemini',
   },
   zh: {
@@ -217,6 +239,8 @@ const WORDS = {
     hoverHint: '鼠标移到侧边栏上时',
     sidebar: '自动关闭侧边栏',
     sidebarHint: '点击侧边栏以外的任意位置时',
+    badge: '标记临时对话',
+    badgeHint: '页面顶部显示明显标签',
     open: '打开 Gemini',
   },
   ja: {
@@ -235,6 +259,8 @@ const WORDS = {
     hoverHint: 'マウスを重ねたとき',
     sidebar: 'サイドバーを自動で閉じる',
     sidebarHint: '外側をクリックしたとき',
+    badge: '一時チャットに目印を付ける',
+    badgeHint: 'ページ上部にはっきり表示',
     open: 'Gemini を開く',
   },
   ko: {
@@ -253,6 +279,8 @@ const WORDS = {
     hoverHint: '마우스를 올릴 때',
     sidebar: '사이드바 자동으로 닫기',
     sidebarHint: '바깥쪽을 클릭할 때',
+    badge: '임시 채팅 표시',
+    badgeHint: '페이지 위쪽에 뚜렷한 라벨',
     open: 'Gemini 열기',
   },
   fa: {
@@ -271,6 +299,8 @@ const WORDS = {
     hoverHint: 'وقتی ماوس روی آن می‌رود',
     sidebar: 'بستن خودکار نوار کناری',
     sidebarHint: 'با کلیک در هر جای بیرون آن',
+    badge: 'مشخص کردن گپ‌های موقت',
+    badgeHint: 'برچسبی واضح در بالای صفحه',
     open: 'باز کردن Gemini',
   },
   hi: {
@@ -289,6 +319,8 @@ const WORDS = {
     hoverHint: 'माउस उस पर ले जाने पर',
     sidebar: 'साइडबार अपने आप बंद करें',
     sidebarHint: 'उसके बाहर कहीं भी क्लिक करने पर',
+    badge: 'अस्थायी चैट पर निशान लगाएँ',
+    badgeHint: 'सबसे ऊपर साफ़ लेबल',
     open: 'Gemini खोलें',
   },
   bn: {
@@ -307,6 +339,8 @@ const WORDS = {
     hoverHint: 'মাউস এর উপর নিলে',
     sidebar: 'সাইডবার নিজে থেকে বন্ধ করুন',
     sidebarHint: 'এর বাইরে কোথাও ক্লিক করলে',
+    badge: 'অস্থায়ী চ্যাট চিহ্নিত করুন',
+    badgeHint: 'উপরে স্পষ্ট লেবেল',
     open: 'Gemini খুলুন',
   },
   ur: {
@@ -325,6 +359,8 @@ const WORDS = {
     hoverHint: 'ماؤس اس پر لے جانے پر',
     sidebar: 'سائیڈبار خود بخود بند کریں',
     sidebarHint: 'اس کے باہر کہیں بھی کلک کرنے پر',
+    badge: 'عارضی چیٹ کی نشاندہی کریں',
+    badgeHint: 'اوپر واضح لیبل',
     open: 'Gemini کھولیں',
   },
 };
@@ -334,7 +370,7 @@ const PARTS = { note: true, rating: true, sources: true, position: true, glow: t
 
 document.addEventListener('DOMContentLoaded', async () => {
   const $ = (id) => document.getElementById(id);
-  const saved = await chrome.storage.local.get({ ...PARTS, hover: true, sidebar: true });
+  const saved = await chrome.storage.local.get({ ...PARTS, hover: true, sidebar: true, badge: false });
   const parts = Object.keys(PARTS);
 
   function render() {
@@ -345,7 +381,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   // an open Gemini page follows the switches at once, without a reload
-  for (const part of [...parts, 'hover', 'sidebar']) {
+  for (const part of [...parts, 'hover', 'sidebar', 'badge']) {
     $(part).checked = saved[part];
     $(part).addEventListener('change', (e) => {
       saved[part] = e.target.checked;

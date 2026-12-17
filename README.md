@@ -39,9 +39,14 @@ It stays open while you select text, so the text does not move under the mouse.
 
 ![The sidebar](store/screenshot2_1280x800.png)
 
+## Temporary chats, marked
+
+Optional, off to begin with: a clear label stays at the top of a temporary chat, so you always know this one is not saved
+in your chats. Gemini writes the same in small letters, but they scroll away.
+
 ## Your choice
 
-Each of the seven has its own switch, all are on to begin with, and an open Gemini page follows a switch at once.
+Each of the eight has its own switch. All but the label on temporary chats are on to begin with, and an open Gemini page follows a switch at once.
 
 The popup comes in 18 languages (Arabic, English, Spanish, Portuguese, French, German, Italian, Turkish, Indonesian,
 Filipino, Russian, Chinese, Japanese, Korean, Hindi, Bengali, Urdu and Persian), light or dark with your system. The
@@ -67,7 +72,7 @@ Or by hand:
 
 | Access | Why |
 | --- | --- |
-| `storage` | Saves your seven switches and the popup language |
+| `storage` | Saves your eight switches and the popup language |
 | `gemini.google.com` | Runs only on Gemini |
 
 The extension makes no network requests, collects nothing and does not read your chats. It only hides parts of the page

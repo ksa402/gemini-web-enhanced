@@ -44,3 +44,33 @@ html:not([data-gcv-glow='show']) .lm-glow::after,
 html:not([data-gcv-glow='show']) input-container::after {
   display: none !important;
 }
+
+/* a label that stays above a temporary chat; content.js sets its text when the switch is on */
+chat-window.is-temporary-chat::before {
+  content: var(--gcv-badge);
+  position: absolute;
+  z-index: 20;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 5px 16px;
+  border: 1.5px dashed #fdd663;
+  border-radius: 999px;
+  background: #2d2410;
+  color: #fdd663;
+  font:
+    600 14px/20px 'Google Sans',
+    sans-serif;
+  white-space: nowrap;
+  pointer-events: none;
+}
+/* Gemini's own small line says the same, but scrolls away with the chat */
+html[data-gcv-badge] .temporary-chat-header .info-text {
+  visibility: hidden;
+}
+/* a narrow window has its own buttons up there */
+@media (max-width: 959.98px) {
+  chat-window.is-temporary-chat::before {
+    top: 60px;
+  }
+}
