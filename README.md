@@ -2,9 +2,9 @@
 
 <img src="src/icons/icon128.png" width="96" alt="">
 
-# Gemini Clean View
+# Gemini Web Enhanced
 
-Hides the extras around Gemini's answers, so you can read them and copy them without the clutter.
+Hides the extras around Gemini's answers, and opens and closes the sidebar for you.
 
 **Completely free and open source** (MIT): no ads, no accounts, no paid version.
 
@@ -19,7 +19,7 @@ Hides the extras around Gemini's answers, so you can read them and copy them wit
 
 </div>
 
-![Screenshot](store/screenshot1_1280x800.png)
+![Before and after](store/screenshot1_1280x800.png)
 
 ## What it hides
 
@@ -29,17 +29,27 @@ Hides the extras around Gemini's answers, so you can read them and copy them wit
 - **The label beside the scrollbar** that names the part of the chat you are in. The scrollbar itself stays.
 - **The glow** behind a new chat, which turns grey and stays there in a temporary chat.
 
-It also closes **the sidebar** when you click anywhere on the page outside it. This has its own switch too.
+## The sidebar, without the button
 
-It drops the console warnings Gemini writes for every Arabic letter in a formula, again each time it redraws the answer.
+- **Opens by itself** when the mouse rests on the closed sidebar, or right beside it.
+- **Closes by itself** when you click anywhere on the page outside it. Click the message box and you can type straight away.
 
-Each one has its own switch, all are on to begin with, and an open Gemini page follows a switch at once.
+It stays open while you select text, so the text does not move under the mouse.
+
+![The sidebar](store/screenshot2_1280x800.png)
+
+## Your choice
+
+Each of the seven has its own switch, all are on to begin with, and an open Gemini page follows a switch at once.
 
 The popup comes in 18 languages (Arabic, English, Spanish, Portuguese, French, German, Italian, Turkish, Indonesian,
 Filipino, Russian, Chinese, Japanese, Korean, Hindi, Bengali, Urdu and Persian), light or dark with your system. The
 hiding does not depend on the language Gemini is in.
 
-![Screenshot](store/screenshot2_1280x800.png)
+Gemini also writes a console warning for every Arabic letter in a formula, again each time it redraws the answer. Those
+are dropped; every other message stays.
+
+![The popup](store/screenshot3_1280x800.png)
 
 ## Install
 
@@ -47,7 +57,7 @@ From the [Chrome Web Store](https://chromewebstore.google.com/detail/cjbjoomhgdn
 
 Or by hand:
 
-1. Download the zip from the [latest release](https://github.com/ksa402/gemini-clean-view/releases/latest) and extract it to a folder you will keep.
+1. Download the zip from the [latest release](https://github.com/ksa402/gemini-web-enhanced/releases/latest) and extract it to a folder you will keep.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Press **Load unpacked** and choose that folder (`src` if you cloned the repository).
 4. Refresh any Gemini page that was already open.
@@ -56,7 +66,7 @@ Or by hand:
 
 | Access | Why |
 | --- | --- |
-| `storage` | Saves your six switches and the popup language |
+| `storage` | Saves your seven switches and the popup language |
 | `gemini.google.com` | Runs only on Gemini |
 
 The extension makes no network requests, collects nothing and does not read your chats. It only hides parts of the page
@@ -68,7 +78,7 @@ with a style sheet and skips two kinds of console warning. Gemini can still make
 src/                 # the extension
 ├── manifest.json
 ├── _locales/        # store name and description translations
-├── content/         # content.css hides the parts; content.js follows the switches and closes the sidebar; page.js drops the log noise
+├── content/         # content.css hides the parts; content.js follows the switches and opens and closes the sidebar; page.js drops the log noise
 ├── icons/           # extension icons
 ├── popup/           # toolbar popup
 └── shared/          # the design and code every popup shares

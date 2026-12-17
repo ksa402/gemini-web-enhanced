@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Sade Gemini"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Gemini’de hata uyarısını, beğen ve beğenme düğmelerini, kaynak adlarını ve kaydırma çubuğu etiketini gizler."
+    "message": "Gemini’de hata uyarısını, oyları, kaynak adlarını ve parıltıyı gizler; kenar çubuğunu kendiliğinden açıp kapatır."
   }
 }

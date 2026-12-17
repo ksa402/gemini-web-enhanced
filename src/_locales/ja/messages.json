@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Gemini すっきり表示"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Gemini の誤りに関する注意書き、高評価と低評価、ソース名、スクロールバー横のラベルを隠します。項目ごとに切り替えできます。"
+    "message": "Gemini の注意書き、評価ボタン、ソース名、背景の光を隠し、サイドバーを自動で開閉します。"
   }
 }

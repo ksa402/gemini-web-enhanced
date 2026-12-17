@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Gemini Ringkas"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Menyembunyikan peringatan kesalahan, suka dan tidak suka, nama sumber, dan label bilah gulir di Gemini."
+    "message": "Menyembunyikan peringatan, penilaian, nama sumber, dan cahaya di Gemini, serta membuka dan menutup bilah samping otomatis."
   }
 }

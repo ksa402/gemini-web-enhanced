@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Gemini 简洁视图"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "隐藏 Gemini 中的出错提示、赞和踩按钮、来源名称以及滚动条旁的标签，每一项都有单独的开关。"
+    "message": "隐藏 Gemini 中的出错提示、评价按钮、来源名称和背景光晕，并自动打开和关闭侧边栏。"
   }
 }

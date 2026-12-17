@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Gemini essenziale"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Nasconde in Gemini l’avviso sugli errori, mi piace e non mi piace, i nomi delle fonti e l’etichetta della barra."
+    "message": "Nasconde in Gemini l’avviso sugli errori, i voti, le fonti e il bagliore, e apre e chiude da sola la barra laterale."
   }
 }

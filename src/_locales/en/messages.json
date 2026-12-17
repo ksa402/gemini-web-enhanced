@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Gemini Clean View"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Hides the mistakes notice, like and dislike, source names, the scrollbar label and the background glow in Gemini."
+    "message": "Hides the mistakes notice, ratings, source names and glow in Gemini, and opens and closes the sidebar by itself."
   }
 }

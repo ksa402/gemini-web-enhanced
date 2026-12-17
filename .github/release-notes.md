@@ -1,10 +1,12 @@
 ## What's new
 
-- New switch: the sidebar closes by itself when you click anywhere on the page outside it.
+- New name: Gemini Web Enhanced (it was Gemini Clean View). Your settings stay.
+- New switch: the closed sidebar opens by itself when the mouse moves over it.
+- Clearer description in all 18 languages, and new pictures.
 
 ## Install
 
-1. Download `gemini-clean-view-<version>.zip` below and extract it to a folder you will keep.
+1. Download `gemini-web-enhanced-<version>.zip` below and extract it to a folder you will keep.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Press **Load unpacked** and choose the folder that contains `manifest.json`.
 

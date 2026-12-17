@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Malinis na Gemini"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Itinatago ang paalala sa mali, like at dislike, pangalan ng source, at label sa scrollbar ng Gemini."
+    "message": "Itinatago ang paalala, rating, source at liwanag sa Gemini, at kusang binubuksan at isinasara ang sidebar."
   }
 }

@@ -1,5 +1,5 @@
 /*
- * Gemini Clean View: what is hidden on the page.
+ * Gemini Web Enhanced: what is hidden on the page.
  * Everything is hidden from the first moment, so nothing flashes while Gemini loads;
  * content.js marks <html> with data-gcv-…="show" for a part the user switched back on.
  * The names are Gemini's own element names, so this works in every language.

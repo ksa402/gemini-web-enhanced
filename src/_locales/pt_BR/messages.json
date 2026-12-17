@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Gemini sem extras"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Oculta no Gemini o aviso de erros, gostei e não gostei, os nomes das fontes e o rótulo da barra de rolagem."
+    "message": "Oculta no Gemini o aviso de erros, as avaliações, as fontes e o brilho, e abre e fecha a barra lateral sozinha."
   }
 }

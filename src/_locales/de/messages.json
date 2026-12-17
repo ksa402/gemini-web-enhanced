@@ -1,8 +1,8 @@
 {
   "appName": {
-    "message": "Gemini aufgeräumt"
+    "message": "Gemini Web Enhanced"
   },
   "appDesc": {
-    "message": "Blendet in Gemini Fehlerhinweis, Daumen hoch und runter, Quellennamen und die Beschriftung an der Bildlaufleiste aus."
+    "message": "Blendet in Gemini Fehlerhinweis, Bewertungen, Quellen und Leuchten aus und öffnet und schließt die Seitenleiste selbst."
   }
 }

@@ -53,7 +53,8 @@ def manifest_for_firefox(source, addon_id):
 def build(root, name):
     """Writes dist/<name>-<version>-firefox.zip and the same as .xpi; returns the zip."""
     source = root / 'src'
-    manifest = manifest_for_firefox(source, f'{root.name.lower()}@ksa402')
+    # the add-on's first name: changing the id would make it a different add-on
+    manifest = manifest_for_firefox(source, 'gemini-clean-view@ksa402')
     target = root / 'dist' / f'{name}-{manifest["version"]}-firefox.zip'
     target.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(target, 'w', zipfile.ZIP_DEFLATED) as archive:
