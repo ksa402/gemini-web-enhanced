@@ -15,6 +15,8 @@ const WORDS = {
     sourcesHint: 'لا تظهر بعد الفقرات ولا عند النسخ',
     position: 'إخفاء نص موضعك في المحادثة',
     glow: 'إخفاء التوهج خلف المحادثة',
+    sidebar: 'إغلاق الشريط الجانبي تلقائيًا',
+    sidebarHint: 'عند الضغط في أي مكان خارجه',
     open: 'فتح Gemini',
   },
   en: {
@@ -29,6 +31,8 @@ const WORDS = {
     sourcesHint: 'Not after paragraphs, not when you copy',
     position: 'Hide the label by the scrollbar',
     glow: 'Hide the glow behind the chat',
+    sidebar: 'Close the sidebar by itself',
+    sidebarHint: 'When you click anywhere outside it',
     open: 'Open Gemini',
   },
   es: {
@@ -43,6 +47,8 @@ const WORDS = {
     sourcesHint: 'Ni tras los párrafos ni al copiar',
     position: 'Ocultar la etiqueta de la barra de desplazamiento',
     glow: 'Ocultar el resplandor del fondo',
+    sidebar: 'Cerrar la barra lateral sola',
+    sidebarHint: 'Al hacer clic fuera de ella',
     open: 'Abrir Gemini',
   },
   pt: {
@@ -57,6 +63,8 @@ const WORDS = {
     sourcesHint: 'Nem após os parágrafos, nem ao copiar',
     position: 'Ocultar o rótulo da barra de rolagem',
     glow: 'Ocultar o brilho do fundo',
+    sidebar: 'Fechar a barra lateral sozinha',
+    sidebarHint: 'Ao clicar fora dela',
     open: 'Abrir o Gemini',
   },
   fr: {
@@ -71,6 +79,8 @@ const WORDS = {
     sourcesHint: 'Ni après les paragraphes, ni à la copie',
     position: 'Masquer l’étiquette de la barre de défilement',
     glow: 'Masquer la lueur en arrière-plan',
+    sidebar: 'Fermer le panneau latéral tout seul',
+    sidebarHint: 'Quand vous cliquez en dehors',
     open: 'Ouvrir Gemini',
   },
   de: {
@@ -85,6 +95,8 @@ const WORDS = {
     sourcesHint: 'Weder nach Absätzen noch beim Kopieren',
     position: 'Beschriftung an der Bildlaufleiste ausblenden',
     glow: 'Leuchten im Hintergrund ausblenden',
+    sidebar: 'Seitenleiste automatisch schließen',
+    sidebarHint: 'Beim Klick außerhalb davon',
     open: 'Gemini öffnen',
   },
   it: {
@@ -99,6 +111,8 @@ const WORDS = {
     sourcesHint: 'Né dopo i paragrafi né quando copi',
     position: 'Nascondi l’etichetta della barra di scorrimento',
     glow: 'Nascondi il bagliore sullo sfondo',
+    sidebar: 'Chiudi la barra laterale da sola',
+    sidebarHint: 'Quando fai clic al di fuori',
     open: 'Apri Gemini',
   },
   tr: {
@@ -113,6 +127,8 @@ const WORDS = {
     sourcesHint: 'Paragraf sonunda da kopyalarken de çıkmaz',
     position: 'Kaydırma çubuğundaki etiketi gizle',
     glow: 'Arka plandaki parıltıyı gizle',
+    sidebar: 'Kenar çubuğunu kendiliğinden kapat',
+    sidebarHint: 'Dışında bir yere tıkladığınızda',
     open: 'Gemini’yi aç',
   },
   id: {
@@ -127,6 +143,8 @@ const WORDS = {
     sourcesHint: 'Tidak muncul setelah paragraf atau saat menyalin',
     position: 'Sembunyikan label di bilah gulir',
     glow: 'Sembunyikan cahaya di latar',
+    sidebar: 'Tutup bilah samping otomatis',
+    sidebarHint: 'Saat Anda mengeklik di luarnya',
     open: 'Buka Gemini',
   },
   fil: {
@@ -141,6 +159,8 @@ const WORDS = {
     sourcesHint: 'Wala pagkatapos ng talata o kapag kumopya',
     position: 'Itago ang label sa scrollbar',
     glow: 'Itago ang liwanag sa likod ng chat',
+    sidebar: 'Kusang isara ang sidebar',
+    sidebarHint: 'Kapag nag-click ka sa labas nito',
     open: 'Buksan ang Gemini',
   },
   ru: {
@@ -155,6 +175,8 @@ const WORDS = {
     sourcesHint: 'Ни после абзацев, ни при копировании',
     position: 'Скрыть подпись у полосы прокрутки',
     glow: 'Скрыть свечение на фоне',
+    sidebar: 'Закрывать боковую панель автоматически',
+    sidebarHint: 'При щелчке вне её',
     open: 'Открыть Gemini',
   },
   zh: {
@@ -169,6 +191,8 @@ const WORDS = {
     sourcesHint: '段落后和复制时都不出现',
     position: '隐藏滚动条旁的标签',
     glow: '隐藏聊天背景的光晕',
+    sidebar: '自动关闭侧边栏',
+    sidebarHint: '点击侧边栏以外的任意位置时',
     open: '打开 Gemini',
   },
   ja: {
@@ -183,6 +207,8 @@ const WORDS = {
     sourcesHint: '段落の後にもコピー時にも出ません',
     position: 'スクロールバー横のラベルを隠す',
     glow: '背景の光を隠す',
+    sidebar: 'サイドバーを自動で閉じる',
+    sidebarHint: '外側をクリックしたとき',
     open: 'Gemini を開く',
   },
   ko: {
@@ -197,6 +223,8 @@ const WORDS = {
     sourcesHint: '단락 뒤에도 복사할 때도 나오지 않음',
     position: '스크롤바 옆 라벨 숨기기',
     glow: '배경의 빛 효과 숨기기',
+    sidebar: '사이드바 자동으로 닫기',
+    sidebarHint: '바깥쪽을 클릭할 때',
     open: 'Gemini 열기',
   },
   fa: {
@@ -211,6 +239,8 @@ const WORDS = {
     sourcesHint: 'نه پس از پاراگراف‌ها و نه هنگام کپی',
     position: 'پنهان کردن برچسب کنار نوار پیمایش',
     glow: 'پنهان کردن درخشش پس‌زمینه',
+    sidebar: 'بستن خودکار نوار کناری',
+    sidebarHint: 'با کلیک در هر جای بیرون آن',
     open: 'باز کردن Gemini',
   },
   hi: {
@@ -225,6 +255,8 @@ const WORDS = {
     sourcesHint: 'न पैराग्राफ़ के बाद, न कॉपी करते समय',
     position: 'स्क्रॉलबार के पास का लेबल छिपाएँ',
     glow: 'पृष्ठभूमि की चमक छिपाएँ',
+    sidebar: 'साइडबार अपने आप बंद करें',
+    sidebarHint: 'उसके बाहर कहीं भी क्लिक करने पर',
     open: 'Gemini खोलें',
   },
   bn: {
@@ -239,6 +271,8 @@ const WORDS = {
     sourcesHint: 'অনুচ্ছেদের পরে বা কপি করার সময় আসে না',
     position: 'স্ক্রলবারের পাশের লেবেল লুকান',
     glow: 'পটভূমির আভা লুকান',
+    sidebar: 'সাইডবার নিজে থেকে বন্ধ করুন',
+    sidebarHint: 'এর বাইরে কোথাও ক্লিক করলে',
     open: 'Gemini খুলুন',
   },
   ur: {
@@ -253,6 +287,8 @@ const WORDS = {
     sourcesHint: 'نہ پیراگراف کے بعد، نہ کاپی کرتے وقت',
     position: 'اسکرول بار کے پاس کا لیبل چھپائیں',
     glow: 'پس منظر کی چمک چھپائیں',
+    sidebar: 'سائیڈبار خود بخود بند کریں',
+    sidebarHint: 'اس کے باہر کہیں بھی کلک کرنے پر',
     open: 'Gemini کھولیں',
   },
 };
@@ -262,21 +298,21 @@ const PARTS = { note: true, rating: true, sources: true, position: true, glow: t
 
 document.addEventListener('DOMContentLoaded', async () => {
   const $ = (id) => document.getElementById(id);
-  const hidden = await chrome.storage.local.get(PARTS);
+  const saved = await chrome.storage.local.get({ ...PARTS, sidebar: true });
   const parts = Object.keys(PARTS);
 
   function render() {
-    const count = parts.filter((part) => hidden[part]).length;
+    const count = parts.filter((part) => saved[part]).length;
     const state = count === parts.length ? 'stateAll' : count ? 'stateSome' : 'stateNone';
     $('state-text').textContent = UI.t(state);
     $('state').dataset.state = count === parts.length ? 'on' : count ? 'warn' : 'idle';
   }
 
   // an open Gemini page follows the switches at once, without a reload
-  for (const part of parts) {
-    $(part).checked = hidden[part];
+  for (const part of [...parts, 'sidebar']) {
+    $(part).checked = saved[part];
     $(part).addEventListener('change', (e) => {
-      hidden[part] = e.target.checked;
+      saved[part] = e.target.checked;
       chrome.storage.local.set({ [part]: e.target.checked });
       render();
     });

@@ -1,7 +1,6 @@
 ## What's new
 
-- New switch: hide the glow behind a new chat and inside temporary chats.
-- Gemini no longer fills the console with a warning for every Arabic letter in a formula.
+- New switch: the sidebar closes by itself when you click anywhere on the page outside it.
 
 ## Install
 
