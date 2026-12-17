@@ -37,3 +37,10 @@ html:not([data-gcv-sources='show'])
 html:not([data-gcv-position='show']) chat-turn-navigation-widget .turn-navigation-pill {
   display: none !important;
 }
+
+/* the coloured glow behind a new chat (grey in a temporary one), and the one behind the message box */
+html:not([data-gcv-glow='show']) .lm-glow::before,
+html:not([data-gcv-glow='show']) .lm-glow::after,
+html:not([data-gcv-glow='show']) input-container::after {
+  display: none !important;
+}

@@ -1,9 +1,7 @@
 ## What's new
 
-- First release: hides the mistakes notice, like and dislike, source names and the label beside the scrollbar in Gemini.
-- Source names are also left out when you select text and copy it.
-- Each part has its own switch, and an open Gemini page follows it at once.
-- The popup in 18 languages, light or dark with your system.
+- New switch: hide the glow behind a new chat and inside temporary chats.
+- Gemini no longer fills the console with a warning for every Arabic letter in a formula.
 
 ## Install
 

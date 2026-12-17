@@ -5,7 +5,7 @@
 (() => {
   'use strict';
 
-  const DEFAULTS = { note: true, rating: true, sources: true, position: true };
+  const DEFAULTS = { note: true, rating: true, sources: true, position: true, glow: true };
 
   function apply(hidden) {
     for (const part of Object.keys(DEFAULTS)) {

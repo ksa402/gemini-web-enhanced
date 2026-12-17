@@ -14,6 +14,7 @@ const WORDS = {
     sources: 'إخفاء أسماء المصادر',
     sourcesHint: 'لا تظهر بعد الفقرات ولا عند النسخ',
     position: 'إخفاء نص موضعك في المحادثة',
+    glow: 'إخفاء التوهج خلف المحادثة',
     open: 'فتح Gemini',
   },
   en: {
@@ -27,6 +28,7 @@ const WORDS = {
     sources: 'Hide source names',
     sourcesHint: 'Not after paragraphs, not when you copy',
     position: 'Hide the label by the scrollbar',
+    glow: 'Hide the glow behind the chat',
     open: 'Open Gemini',
   },
   es: {
@@ -40,6 +42,7 @@ const WORDS = {
     sources: 'Ocultar los nombres de las fuentes',
     sourcesHint: 'Ni tras los párrafos ni al copiar',
     position: 'Ocultar la etiqueta de la barra de desplazamiento',
+    glow: 'Ocultar el resplandor del fondo',
     open: 'Abrir Gemini',
   },
   pt: {
@@ -53,6 +56,7 @@ const WORDS = {
     sources: 'Ocultar os nomes das fontes',
     sourcesHint: 'Nem após os parágrafos, nem ao copiar',
     position: 'Ocultar o rótulo da barra de rolagem',
+    glow: 'Ocultar o brilho do fundo',
     open: 'Abrir o Gemini',
   },
   fr: {
@@ -66,6 +70,7 @@ const WORDS = {
     sources: 'Masquer les noms des sources',
     sourcesHint: 'Ni après les paragraphes, ni à la copie',
     position: 'Masquer l’étiquette de la barre de défilement',
+    glow: 'Masquer la lueur en arrière-plan',
     open: 'Ouvrir Gemini',
   },
   de: {
@@ -79,6 +84,7 @@ const WORDS = {
     sources: 'Quellennamen ausblenden',
     sourcesHint: 'Weder nach Absätzen noch beim Kopieren',
     position: 'Beschriftung an der Bildlaufleiste ausblenden',
+    glow: 'Leuchten im Hintergrund ausblenden',
     open: 'Gemini öffnen',
   },
   it: {
@@ -92,6 +98,7 @@ const WORDS = {
     sources: 'Nascondi i nomi delle fonti',
     sourcesHint: 'Né dopo i paragrafi né quando copi',
     position: 'Nascondi l’etichetta della barra di scorrimento',
+    glow: 'Nascondi il bagliore sullo sfondo',
     open: 'Apri Gemini',
   },
   tr: {
@@ -105,6 +112,7 @@ const WORDS = {
     sources: 'Kaynak adlarını gizle',
     sourcesHint: 'Paragraf sonunda da kopyalarken de çıkmaz',
     position: 'Kaydırma çubuğundaki etiketi gizle',
+    glow: 'Arka plandaki parıltıyı gizle',
     open: 'Gemini’yi aç',
   },
   id: {
@@ -118,6 +126,7 @@ const WORDS = {
     sources: 'Sembunyikan nama sumber',
     sourcesHint: 'Tidak muncul setelah paragraf atau saat menyalin',
     position: 'Sembunyikan label di bilah gulir',
+    glow: 'Sembunyikan cahaya di latar',
     open: 'Buka Gemini',
   },
   fil: {
@@ -131,6 +140,7 @@ const WORDS = {
     sources: 'Itago ang pangalan ng source',
     sourcesHint: 'Wala pagkatapos ng talata o kapag kumopya',
     position: 'Itago ang label sa scrollbar',
+    glow: 'Itago ang liwanag sa likod ng chat',
     open: 'Buksan ang Gemini',
   },
   ru: {
@@ -144,6 +154,7 @@ const WORDS = {
     sources: 'Скрыть названия источников',
     sourcesHint: 'Ни после абзацев, ни при копировании',
     position: 'Скрыть подпись у полосы прокрутки',
+    glow: 'Скрыть свечение на фоне',
     open: 'Открыть Gemini',
   },
   zh: {
@@ -157,6 +168,7 @@ const WORDS = {
     sources: '隐藏来源名称',
     sourcesHint: '段落后和复制时都不出现',
     position: '隐藏滚动条旁的标签',
+    glow: '隐藏聊天背景的光晕',
     open: '打开 Gemini',
   },
   ja: {
@@ -170,6 +182,7 @@ const WORDS = {
     sources: 'ソース名を隠す',
     sourcesHint: '段落の後にもコピー時にも出ません',
     position: 'スクロールバー横のラベルを隠す',
+    glow: '背景の光を隠す',
     open: 'Gemini を開く',
   },
   ko: {
@@ -183,6 +196,7 @@ const WORDS = {
     sources: '출처 이름 숨기기',
     sourcesHint: '단락 뒤에도 복사할 때도 나오지 않음',
     position: '스크롤바 옆 라벨 숨기기',
+    glow: '배경의 빛 효과 숨기기',
     open: 'Gemini 열기',
   },
   fa: {
@@ -196,6 +210,7 @@ const WORDS = {
     sources: 'پنهان کردن نام منابع',
     sourcesHint: 'نه پس از پاراگراف‌ها و نه هنگام کپی',
     position: 'پنهان کردن برچسب کنار نوار پیمایش',
+    glow: 'پنهان کردن درخشش پس‌زمینه',
     open: 'باز کردن Gemini',
   },
   hi: {
@@ -209,6 +224,7 @@ const WORDS = {
     sources: 'स्रोतों के नाम छिपाएँ',
     sourcesHint: 'न पैराग्राफ़ के बाद, न कॉपी करते समय',
     position: 'स्क्रॉलबार के पास का लेबल छिपाएँ',
+    glow: 'पृष्ठभूमि की चमक छिपाएँ',
     open: 'Gemini खोलें',
   },
   bn: {
@@ -222,6 +238,7 @@ const WORDS = {
     sources: 'উৎসের নাম লুকান',
     sourcesHint: 'অনুচ্ছেদের পরে বা কপি করার সময় আসে না',
     position: 'স্ক্রলবারের পাশের লেবেল লুকান',
+    glow: 'পটভূমির আভা লুকান',
     open: 'Gemini খুলুন',
   },
   ur: {
@@ -235,12 +252,13 @@ const WORDS = {
     sources: 'ماخذ کے نام چھپائیں',
     sourcesHint: 'نہ پیراگراف کے بعد، نہ کاپی کرتے وقت',
     position: 'اسکرول بار کے پاس کا لیبل چھپائیں',
+    glow: 'پس منظر کی چمک چھپائیں',
     open: 'Gemini کھولیں',
   },
 };
 
 const GEMINI = 'https://gemini.google.com/';
-const PARTS = { note: true, rating: true, sources: true, position: true };
+const PARTS = { note: true, rating: true, sources: true, position: true, glow: true };
 
 document.addEventListener('DOMContentLoaded', async () => {
   const $ = (id) => document.getElementById(id);

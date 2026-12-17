@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "default_locale": "en",
   "name": "__MSG_appName__",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "__MSG_appDesc__",
   "permissions": ["storage"],
   "host_permissions": ["https://gemini.google.com/*"],
@@ -23,6 +23,12 @@
     "128": "icons/icon128.png"
   },
   "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content/page.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
     {
       "matches": ["https://gemini.google.com/*"],
       "css": ["content/content.css"],

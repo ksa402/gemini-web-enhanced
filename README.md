@@ -27,6 +27,9 @@ Hides the extras around Gemini's answers, so you can read them and copy them wit
 - **Like and dislike** under every answer. The copy button and the rest stay.
 - **Source names** after paragraphs (a file, a picture or a site). They are also left out when you select text and copy it.
 - **The label beside the scrollbar** that names the part of the chat you are in. The scrollbar itself stays.
+- **The glow** behind a new chat, which turns grey and stays there in a temporary chat.
+
+It also drops the console warnings Gemini writes for every Arabic letter in a formula, again each time it redraws the answer.
 
 Each one has its own switch, all are on to begin with, and an open Gemini page follows a switch at once.
 
@@ -51,11 +54,11 @@ Or by hand:
 
 | Access | Why |
 | --- | --- |
-| `storage` | Saves your four switches and the popup language |
+| `storage` | Saves your five switches and the popup language |
 | `gemini.google.com` | Runs only on Gemini |
 
 The extension makes no network requests, collects nothing and does not read your chats. It only hides parts of the page
-with a style sheet. Gemini can still make mistakes, so check important answers.
+with a style sheet and skips two kinds of console warning. Gemini can still make mistakes, so check important answers.
 
 ## Project structure
 
@@ -63,7 +66,7 @@ with a style sheet. Gemini can still make mistakes, so check important answers.
 src/                 # the extension
 ├── manifest.json
 ├── _locales/        # store name and description translations
-├── content/         # content.css hides the parts; content.js follows the switches
+├── content/         # content.css hides the parts; content.js follows the switches; page.js drops the log noise
 ├── icons/           # extension icons
 ├── popup/           # toolbar popup
 └── shared/          # the design and code every popup shares
