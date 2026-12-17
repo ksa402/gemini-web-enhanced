@@ -31,7 +31,8 @@ Hides the extras around Gemini's answers, and opens and closes the sidebar for y
 
 ## The sidebar, without the button
 
-- **Opens by itself** when the mouse rests on the closed sidebar, or right beside it.
+- **Opens by itself** when the mouse rests on the closed sidebar, or right beside it. In a narrow window, where Gemini has
+  no sidebar on the page, rest it at the edge the sidebar slides in from.
 - **Closes by itself** when you click anywhere on the page outside it. Click the message box and you can type straight away.
 
 It stays open while you select text, so the text does not move under the mouse.

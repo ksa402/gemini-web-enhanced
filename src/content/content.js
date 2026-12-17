@@ -28,7 +28,10 @@
     apply(Object.fromEntries(Object.entries(changes).map(([key, { newValue }]) => [key, newValue ?? true])));
   });
 
-  const OPEN_BUTTON = '.side-nav-menu-button button.side-nav-sparkle-button';
+  // a narrow window has no sidebar until its menu button slides one in over the page (mat-sidenav)
+  const MENU_BUTTON = '.side-nav-menu-button [data-test-id="side-nav-menu-button"] button';
+  const OPEN_BUTTON = `.side-nav-menu-button button.side-nav-sparkle-button, ${MENU_BUTTON}`;
+  const IS_OPEN = 'bard-sidenav.sidenav-open, mat-sidenav.mat-drawer-opened';
   const CLOSE_BUTTON = 'bard-sidenav.sidenav-open .close-sidenav-button button';
   // Gemini's own menus and dialogs open in an overlay: a click there is not a click on the page
   const NOT_PAGE = 'bard-sidenav, .side-nav-menu-button, .cdk-overlay-container';
@@ -41,12 +44,12 @@
     if (!button) return;
     const focused = document.activeElement;
     const keepFocus = (e) => {
-      if (!e.target.closest('bard-sidenav, .side-nav-menu-button')) return;
+      if (!e.target.closest('bard-sidenav, mat-sidenav, .side-nav-menu-button')) return;
       if (focused === document.body) e.target.blur();
       else focused.focus({ preventScroll: true });
     };
     document.addEventListener('focusin', keepFocus);
-    setTimeout(() => document.removeEventListener('focusin', keepFocus), 600);
+    setTimeout(() => document.removeEventListener('focusin', keepFocus), 1000);
     button.click();
   }
 
@@ -56,7 +59,10 @@
       if (!event.isTrusted) return;
       const path = event.composedPath().filter((node) => node instanceof Element);
       // the "open sidebar" button has just turned into the logo, which would leave this chat
-      if (performance.now() - openedAt < 1000 && path.some((node) => node.matches('.side-nav-menu-button'))) {
+      if (
+        performance.now() - openedAt < 1000 &&
+        path.some((node) => node.matches('.side-nav-menu-button, .side-nav-sparkle-button'))
+      ) {
         event.preventDefault();
         event.stopImmediatePropagation();
         return;
@@ -74,6 +80,7 @@
   );
 
   const NEAR = 12; // px beside the closed sidebar that already count
+  const EDGE = 28; // px at the edge of a narrow window, where the sidebar slides in
   const REST = 120; // ms the mouse stays there, so passing by does not open it
   let near = false;
   let timer = 0;
@@ -81,7 +88,10 @@
   function isNear(x) {
     if (x > 400 && x < innerWidth - 400) return false;
     const box = document.querySelector('bard-sidenav')?.getBoundingClientRect();
-    return Boolean(box?.width) && x >= box.left - NEAR && x <= box.right + NEAR;
+    if (box?.width) return x >= box.left - NEAR && x <= box.right + NEAR;
+    const menu = document.querySelector(MENU_BUTTON)?.getBoundingClientRect();
+    if (!menu?.width) return false;
+    return menu.left < innerWidth / 2 ? x <= EDGE : x >= innerWidth - EDGE;
   }
 
   function setNear(value) {
@@ -89,7 +99,7 @@
     near = value;
     clearTimeout(timer);
     // only on the way in: closing it with its own button leaves it closed until the mouse comes back
-    if (near && openSidebar && !document.querySelector('bard-sidenav.sidenav-open'))
+    if (near && openSidebar && !document.querySelector(IS_OPEN))
       timer = setTimeout(() => {
         if (document.querySelector('.cdk-overlay-backdrop-showing')) return;
         openedAt = performance.now();

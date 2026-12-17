@@ -1,8 +1,6 @@
 ## What's new
 
-- New name: Gemini Web Enhanced (it was Gemini Clean View). Your settings stay.
-- New switch: the closed sidebar opens by itself when the mouse moves over it.
-- Clearer description in all 18 languages, and new pictures.
+- The sidebar also opens under the mouse in a narrow or half-screen window: rest the mouse at the edge it slides in from.
 
 ## Install
 
