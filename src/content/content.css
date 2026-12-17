@@ -45,15 +45,17 @@ html:not([data-gcv-glow='show']) input-container::after {
   display: none !important;
 }
 
-/* a label that stays above a temporary chat; content.js sets its text when the switch is on */
+/*
+ * A label on a temporary chat; content.js sets its text when the switch is on.
+ * It sits beside the "new chat" button at the top, or in that corner when the button is not there.
+ */
+chat-app:has(chat-window.is-temporary-chat)
+  top-bar-actions
+  [data-test-id='new-chat-button-container']::before,
 chat-window.is-temporary-chat::before {
   content: var(--gcv-badge);
-  position: absolute;
-  z-index: 20;
-  top: 12px;
-  left: 50%;
-  transform: translateX(-50%);
-  padding: 5px 16px;
+  flex: none;
+  padding: 3px 14px;
   border: 1.5px dashed #fdd663;
   border-radius: 999px;
   background: #2d2410;
@@ -64,13 +66,25 @@ chat-window.is-temporary-chat::before {
   white-space: nowrap;
   pointer-events: none;
 }
+html[data-gcv-badge]
+  chat-app:has(chat-window.is-temporary-chat)
+  top-bar-actions
+  [data-test-id='new-chat-button-container'] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+chat-window.is-temporary-chat::before {
+  position: absolute;
+  z-index: 20;
+  top: 14px;
+  inset-inline-end: 16px;
+}
+chat-app:has(top-bar-actions [data-test-id='new-chat-button-container'])
+  chat-window.is-temporary-chat::before {
+  display: none;
+}
 /* Gemini's own small line says the same, but scrolls away with the chat */
 html[data-gcv-badge] .temporary-chat-header .info-text {
   visibility: hidden;
-}
-/* a narrow window has its own buttons up there */
-@media (max-width: 959.98px) {
-  chat-window.is-temporary-chat::before {
-    top: 60px;
-  }
 }

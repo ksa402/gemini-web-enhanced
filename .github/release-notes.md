@@ -1,6 +1,6 @@
 ## What's new
 
-- New switch, off to begin with: a clear label stays at the top of temporary chats.
+- The label on temporary chats now sits beside the new chat button, on the right or on the left to match the page's language.
 
 ## Install
 

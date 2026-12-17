@@ -41,7 +41,7 @@ It stays open while you select text, so the text does not move under the mouse.
 
 ## Temporary chats, marked
 
-Optional, off to begin with: a clear label stays at the top of a temporary chat, so you always know this one is not saved
+Optional, off to begin with: a clear label stays beside the new chat button in a temporary chat, so you always know this one is not saved
 in your chats. Gemini writes the same in small letters, but they scroll away.
 
 ## Your choice
